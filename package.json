@@ -1,0 +1,14 @@
+{
+  "name": "chat-tempo-real",
+  "version": "1.0.0",
+  "description": "Aplicacao de chat em tempo real com Node.js, Express, WebSocket e persistencia JSON.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0"
+  }
+}
