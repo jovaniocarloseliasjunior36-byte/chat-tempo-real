@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#101827">
+  <title>Chat em Tempo Real</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="app">
+    <header class="topbar">
+      <div class="brand-mark">C</div>
+      <div>
+        <h1>Chat em Tempo Real</h1>
+        <p>Converse instantaneamente</p>
+      </div>
+      <div class="connection"><span id="statusDot"></span><span id="statusText">Conectando...</span></div>
+    </header>
+
+    <section class="chat-panel">
+      <div class="intro">
+        <h2>Bem-vindo ao chat!</h2>
+        <p>As mensagens são compartilhadas com todos os usuários conectados.</p>
+      </div>
+
+      <div id="messages" class="messages" aria-live="polite">
+        <div class="empty-state" id="emptyState">Nenhuma mensagem ainda. Comece a conversa!</div>
+      </div>
+
+      <form id="chatForm" class="composer">
+        <label class="sr-only" for="username">Seu nome</label>
+        <input id="username" maxlength="24" placeholder="Seu nome" autocomplete="nickname" required>
+        <label class="sr-only" for="messageInput">Mensagem</label>
+        <input id="messageInput" maxlength="1000" placeholder="Digite sua mensagem..." autocomplete="off" required>
+        <button id="sendButton" type="submit" aria-label="Enviar mensagem">Enviar <span>➤</span></button>
+      </form>
+      <p class="hint">Pressione Enter para enviar • Até 1.000 caracteres por mensagem</p>
+    </section>
+    <footer>Projeto acadêmico • Node.js + WebSocket</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
